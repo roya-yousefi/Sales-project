@@ -31,7 +31,7 @@ The goal of this project is to extract meaningful insights from sales data using
 - Analyzed revenue trends over time to understand overall business growth and performance.
 - Investigated seasonal patterns to identify periods of high and low sales activity.
 - Examined monthly sales distribution to detect peak performance months.
-- Evaluated post-holiday sales behavior to understand demand drop after peak seasons.
+- Evaluated post-holiday sales behavior to understand the demand drop after peak seasons.
 - Performed product line analysis to identify which categories contribute most to revenue.
 - Applied RFM segmentation to understand customer value, loyalty, and churn risk.
 - Studied customer purchasing behavior to support CRM and retention strategies.
